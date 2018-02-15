@@ -1,1 +1,1 @@
-**LINKS:** [Home page](https://github.com/byTyneeZ/TZTZTZ/wiki/Home)
+**Go to:** [Home page](https://github.com/byTyneeZ/TZTZTZ/wiki/Home)
