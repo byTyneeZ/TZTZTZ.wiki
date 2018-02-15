@@ -1,3 +1,3 @@
 # Welcome to Hello World!
 
-**Click:** 
+**Click:** [Doc page](https://github.com/byTyneeZ/TZTZTZ/wiki/Doc)
